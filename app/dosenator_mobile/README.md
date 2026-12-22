@@ -77,7 +77,7 @@ Install ke HP: `adb install -r build\app\outputs\flutter-apk\app-release.apk`, a
 ### Kunci rilis dan distribusi
 
 APK siap bagi ada di folder utama proyek di PC pembuat: `output\Dosenator-v1.0.0.apk` (Android 7.0+,
-64-bit). APK, kunci rilis, slide, dan dataset tidak ikut di repositori ini.
+64-bit). APK, kunci rilis, dan dataset tidak ikut di repositori ini.
 
 - Build rilis ditandatangani dengan `android\dosenator-release.jks`; kata sandinya di
   `android\key.properties`. **Cadangkan kedua file ini dan jangan dibagikan.** Kalau hilang, versi

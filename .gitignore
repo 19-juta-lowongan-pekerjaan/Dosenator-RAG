@@ -123,9 +123,12 @@ app.*.symbols
 !/dev/ci/**/Gemfile.lock
 
 # ---- Dosenator ----
-# Data asli kelas (nama, NIM, nomor HP), slide, dan APK jadi: tidak diunggah.
+# Data asli kelas (nama, NIM, nomor HP) dan APK jadi: tidak diunggah.
 /dataset/
-/ppt/
+# Dari ppt hanya presentasi final; sumbernya memuat nama dan nomor asli.
+/ppt/*
+!/ppt/DOSENATOR-RAG Presentation (Revisi).pptx
+!/ppt/DOSENATOR-RAG Presentation (Revisi).pdf
 /output/
 # Ekspor chat dan model tidak boleh ikut, di folder mana pun.
 WhatsApp Chat*
