@@ -121,3 +121,22 @@ app.*.symbols
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 !/dev/ci/**/Gemfile.lock
+
+# ---- Dosenator ----
+# Data asli kelas (nama, NIM, nomor HP), slide, dan APK jadi: tidak diunggah.
+/dataset/
+/ppt/
+/output/
+# Ekspor chat dan model tidak boleh ikut, di folder mana pun.
+WhatsApp Chat*
+*.gguf
+*.apk
+*.aab
+# Kunci rilis Android
+key.properties
+*.keystore
+# Diambil oleh native/fetch_llama.ps1
+/app/dosenator_mobile/native/llama.cpp/
+__pycache__/
+# Aplikasi perlu versi dependensi yang terkunci
+!/app/dosenator_mobile/pubspec.lock
